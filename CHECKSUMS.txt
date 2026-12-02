@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+4363b80179ff8110c6cd7ad0a25b27bcfbe5a0ff521bf7bf5dbda5292df6342d  sc_sage_recommended_win_lin_v1.0.0.zip
+aac7fab41b4f6fb875f1b556f345d4649d9a792a3926d6f258c7885903360be9  install_sage_recommended.ps1
